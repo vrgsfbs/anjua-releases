@@ -6,9 +6,9 @@
 
 [Последний релиз](https://github.com/vrgsfbs/anjua-releases/releases/latest)
 
-Версия 0.1.0 доступна для **macOS на Apple Silicon (M1 и новее)**:
+Последний релиз доступен для **macOS на Apple Silicon (M1 и новее)**.
 
-- `anjua_0.1.0_macos_arm64.dmg` — образ приложения;
+- `anjua_<версия>_macos_arm64.dmg` — образ приложения;
 - `SHA256SUMS.txt` — контрольная сумма SHA-256.
 
 ## Установка
